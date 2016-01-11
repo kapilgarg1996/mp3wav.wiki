@@ -14,3 +14,10 @@ mp3wav is a python project which converts mp3 files to wav files using ffmpeg li
 
 ###Method 2
 run `pip install -e git+https://github.com/kapilgarg1996/mp3wav.gitegg=mp3wav`
+
+##How to use
+###Command line
+`mp3wav --flags-- input-file output-file`
+####flags
+`-o --overwrite`: To overwrite the output file
+`-a --app`: To run the GUI Application (Input and outfile file names are not required for gui mode)
