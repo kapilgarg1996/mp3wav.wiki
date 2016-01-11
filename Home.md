@@ -13,7 +13,7 @@ mp3wav is a python project which converts mp3 files to wav files using ffmpeg li
 2. run `python setup.py install`
 
 ###Method 2
-run `pip install -e git+https://github.com/kapilgarg1996/mp3wav.gitegg=mp3wav`
+run `pip install -e git+https://github.com/kapilgarg1996/mp3wav.git#egg=mp3wav`
 
 ##How to use
 ###Command line
